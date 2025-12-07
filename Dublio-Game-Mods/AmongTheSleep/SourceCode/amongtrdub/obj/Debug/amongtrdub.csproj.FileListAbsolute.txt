@@ -1,0 +1,6 @@
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\bin\Debug\amongtrdub.dll
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\bin\Debug\amongtrdub.pdb
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\obj\Debug\amongtrdub.csproj.AssemblyReference.cache
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\obj\Debug\amongtrdub.csproj.CoreCompileInputs.cache
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\obj\Debug\amongtrdub.dll
+C:\Users\Emre\source\repos\amongtrdub\amongtrdub\obj\Debug\amongtrdub.pdb

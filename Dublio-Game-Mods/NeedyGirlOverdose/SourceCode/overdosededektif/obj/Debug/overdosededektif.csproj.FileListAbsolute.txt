@@ -1,0 +1,6 @@
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\bin\Debug\overdosededektif.dll
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\bin\Debug\overdosededektif.pdb
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\obj\Debug\overdosededektif.csproj.AssemblyReference.cache
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\obj\Debug\overdosededektif.csproj.CoreCompileInputs.cache
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\obj\Debug\overdosededektif.dll
+C:\Users\Emre\source\repos\overdosededektif\overdosededektif\obj\Debug\overdosededektif.pdb
